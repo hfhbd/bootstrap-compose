@@ -7,13 +7,7 @@ plugins {
 kotlin {
     js {
         useEsModules()
-        browser {
-            commonWebpackConfig {
-                scssSupport {
-                    enabled = true
-                }
-            }
-        }
+        browser()
         compilerOptions {
             target = "es2015"
         }
