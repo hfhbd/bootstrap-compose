@@ -22,8 +22,8 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-      - uses: actions/configure-pages@v6
-      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6.0.0
+      - uses: actions/checkout@v7.0.1
       - uses: gradle/actions/setup-gradle@v6.4.1
         with:
           build-scan-publish: true
@@ -32,9 +32,9 @@ jobs:
 
       - name: Generate Docs
         run: ./gradlew :showcase:jsBrowserDistribution
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: showcase/build/dist/js/productionExecutable
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@v5.0.1

@@ -1,5 +1,6 @@
 plugins {
     id("io.gitlab.arturbosch.detekt")
+    id("io.github.hfhbd.mavencentral.upload")
 }
 
 detekt {
@@ -14,7 +15,7 @@ detekt {
     autoCorrect = true
     buildUponDefaultConfig = true
     reports {
-        sarif.required.set(true)
+        sarif.required = true
     }
 
     dependencies {
@@ -24,4 +25,11 @@ detekt {
 
 plugins.withType<org.jetbrains.kotlin.gradle.targets.js.nodejs.NodeJsRootPlugin> {
     the<org.jetbrains.kotlin.gradle.targets.js.nodejs.NodeJsEnvSpec>().downloadBaseUrl = null
+}
+
+mavenCentral {
+    dependencies {
+        publishToMavenCentral(project(":core"))
+        publishToMavenCentral(project(":icons"))
+    }
 }

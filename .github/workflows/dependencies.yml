@@ -15,7 +15,7 @@ jobs:
       contents: write
 
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: gradle/actions/dependency-submission@v6.4.1
 
   dependency-review:
@@ -23,4 +23,4 @@ jobs:
     needs: dependency-submission
     if: github.event_name == 'pull_request'
     steps:
-      - uses: actions/dependency-review-action@v5
+      - uses: actions/dependency-review-action@v5.0.1

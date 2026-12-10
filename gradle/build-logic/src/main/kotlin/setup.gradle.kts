@@ -10,12 +10,12 @@ kotlin {
         browser {
             commonWebpackConfig {
                 scssSupport {
-                    enabled.set(true)
+                    enabled = true
                 }
             }
         }
         compilerOptions {
-            target.set("es2015")
+            target = "es2015"
         }
     }
     sourceSets {

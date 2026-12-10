@@ -8,7 +8,7 @@ kotlin {
             binaries.executable()
             useEsModules()
             compilerOptions {
-                target.set("es2015")
+                target = "es2015"
             }
         }
     }
@@ -18,8 +18,8 @@ kotlin {
             dependencies {
                 implementation(libs.compose.runtime)
                 implementation(libs.coroutines.core)
-                implementation(project(":bootstrap-compose"))
-                implementation(project(":bootstrap-compose-icons"))
+                implementation(project(":core"))
+                implementation(project(":icons"))
             }
         }
     }
