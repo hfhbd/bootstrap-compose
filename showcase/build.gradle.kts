@@ -6,6 +6,7 @@ kotlin {
     js {
         browser {
             binaries.executable()
+            useEsModules()
             commonWebpackConfig {
                 scssSupport {
                     enabled = true
