@@ -9,12 +9,6 @@ plugins {
 }
 
 kotlin {
-    js {
-        browser {
-            binaries.library()
-        }
-    }
-
     explicitApi()
 }
 
