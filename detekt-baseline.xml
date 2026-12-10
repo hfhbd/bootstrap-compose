@@ -1,11 +1,30 @@
 <?xml version="1.0" ?>
 <SmellBaseline>
-  <ManuallySuppressedIssues></ManuallySuppressedIssues>
+  <ManuallySuppressedIssues/>
   <CurrentIssues>
     <ID>CyclomaticComplexMethod:Main.kt$fun main()</ID>
     <ID>FunctionNaming:GridBox.kt$GridContentBuilder$public fun Styling.GridItem(spec: GridItemLayout.() -&gt; Unit)</ID>
     <ID>FunctionNaming:ListGroup.kt$private fun &lt;T : HTMLElement&gt; AttrsScope&lt;T&gt;.ListGroupAttrs( flush: Boolean = false, numbered: Boolean = false, listGroupDirection: ListGroupDirection = ListGroupDirection.Vertical, attrs: AttrBuilderContext&lt;T&gt;? = null, )</ID>
     <ID>FunctionNaming:ListGroup.kt$private fun &lt;T : HTMLElement&gt; AttrsScope&lt;T&gt;.ListItemAttrs( active: Boolean = false, disabled: Boolean = false, actionable: Boolean = false, background: Color? = null, attrs: AttrBuilderContext&lt;T&gt;? = null, )</ID>
+    <ID>InvalidPackageDeclaration:AlertView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:AutocompleteView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:BoxView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:ChecksAndRadiosView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:DropDownView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:FormView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:GridBoxView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:InputGroupView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:ListGroupView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:Main.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:ModalView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:NavbarView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:OffcanvasView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:RangeView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:RawInputView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:SelectView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:TableTest.kt$package io.github.hfhbd.bootstrapcompose</ID>
+    <ID>InvalidPackageDeclaration:TableView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
+    <ID>InvalidPackageDeclaration:ToastView.kt$package io.github.hfhbd.bootstrapcompose.showcase</ID>
     <ID>LongMethod:Table.kt$Table.Pagination$public fun defaultControl(): PageControl&lt;T&gt;</ID>
     <ID>LongParameterList:Table.kt$Table.Builder$( title: String, scope: Scope? = null, header: Header? = null, footer: Footer? = null, cellColor: Color? = null, verticalAlignment: Layout.VerticalAlignment? = null, cell: ContentBuilder&lt;HTMLTableCellElement&gt; )</ID>
     <ID>LongParameterList:Table.kt$Table.OffsetPagination$( data: List&lt;T&gt;, entriesPerPageLimit: State&lt;Int&gt;, startPageIndex: Int = 0, position: Pagination.Position = Pagination.Position.Bottom, numberOfButtons: Int = 5, actionNavigateBack: ((CurrentPage&lt;T&gt;, Pagination.Page&lt;T&gt;) -&gt; Unit)? = null, actionNavigateForward: ((CurrentPage&lt;T&gt;, Pagination.Page&lt;T&gt;) -&gt; Unit)? = null, control: PageControl&lt;T&gt; )</ID>

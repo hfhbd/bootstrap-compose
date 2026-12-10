@@ -4,7 +4,7 @@ plugins {
 }
 
 dependencies {
-    implementation(libs.plugins.kotlin.js.toDep())
+    implementation(libs.plugins.kotlin.multiplatform.toDep())
     implementation(libs.plugins.kotlin.plugin.compose.toDep())
     implementation(libs.plugins.licensee.toDep())
     implementation(libs.plugins.detekt.toDep())

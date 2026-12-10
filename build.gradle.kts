@@ -1,5 +1,6 @@
 plugins {
     id("io.gitlab.arturbosch.detekt")
+    id("io.github.hfhbd.mavencentral.upload")
 }
 
 detekt {

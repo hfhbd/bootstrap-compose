@@ -15,7 +15,7 @@ enableFeaturePreview("STABLE_CONFIGURATION_CACHE")
 
 rootProject.name = "bootstrap-compose"
 
-include(":bootstrap-compose")
-include(":bootstrap-compose-icons")
+include(":core")
+include(":icons")
 
 include(":showcase")

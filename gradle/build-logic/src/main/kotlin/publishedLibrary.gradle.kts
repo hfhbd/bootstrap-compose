@@ -1,6 +1,4 @@
 import org.gradle.api.publish.maven.*
-import org.gradle.kotlin.dsl.*
-import java.util.*
 
 plugins {
     id("setup")
@@ -19,7 +17,7 @@ kotlin {
     explicitApi()
 }
 
-val emptyJar by tasks.registering(Jar::class)
+val emptyJar = tasks.register("emptyJar", Jar::class)
 
 publishing {
     publications {
@@ -28,26 +26,26 @@ publishing {
                 classifier = "javadoc"
             }
             pom {
-                name.set("app.softwork Bootstrap Library for JetBrains Compose Web")
-                description.set("A wrapper for Bootstrap to use with JetBrains Compose Web")
-                url.set("https://github.com/hfhbd/bootstrap-compose")
+                name = "app.softwork Bootstrap Library for JetBrains Compose Web"
+                description = "A wrapper for Bootstrap to use with JetBrains Compose Web"
+                url = "https://github.com/hfhbd/bootstrap-compose"
                 licenses {
                     license {
-                        name.set("Apache-2.0")
-                        url.set("https://www.apache.org/licenses/LICENSE-2.0.txt")
+                        name = "Apache-2.0"
+                        url = "https://www.apache.org/licenses/LICENSE-2.0.txt"
                     }
                 }
                 developers {
                     developer {
-                        id.set("hfhbd")
-                        name.set("Philip Wedemann")
-                        email.set("mybztg+mavencentral@icloud.com")
+                        id = "hfhbd"
+                        name = "Philip Wedemann"
+                        email = "mybztg+mavencentral@icloud.com"
                     }
                 }
                 scm {
-                    connection.set("scm:git://github.com/hfhbd/bootstrap-compose.git")
-                    developerConnection.set("scm:git://github.com/hfhbd/bootstrap-compose.git")
-                    url.set("https://github.com/hfhbd/bootstrap-compose")
+                    connection = "scm:git://github.com/hfhbd/bootstrap-compose.git"
+                    developerConnection = "scm:git://github.com/hfhbd/bootstrap-compose.git"
+                    url = "https://github.com/hfhbd/bootstrap-compose"
                 }
             }
         }
@@ -55,11 +53,12 @@ publishing {
 }
 
 signing {
-    val signingKey = providers.gradleProperty("SIGNING_PRIVATE_KEY")
-    if (signingKey.isPresent) {
-        useInMemoryPgpKeys(signingKey.get(), providers.gradleProperty("SIGNING_PASSWORD").get())
-        sign(publishing.publications)
-    }
+    useInMemoryPgpKeys(
+        providers.gradleProperty("signingKey").orNull,
+        providers.gradleProperty("signingPassword").orNull,
+    )
+    isRequired = providers.gradleProperty("signingKey").isPresent
+    sign(publishing.publications)
 }
 
 // https://youtrack.jetbrains.com/issue/KT-46466
