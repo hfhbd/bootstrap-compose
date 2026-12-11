@@ -29,6 +29,7 @@ public object Table {
         public val color: Color? = null,
         val scope: Scope?,
         val verticalAlignment: Layout.VerticalAlignment?,
+        val cellAttrs: AttrBuilderContext<HTMLTableCellElement>? = null,
         val content: ContentBuilder<HTMLTableCellElement>
     )
 
@@ -69,6 +70,7 @@ public object Table {
             footer: Footer? = null,
             cellColor: Color? = null,
             verticalAlignment: Layout.VerticalAlignment? = null,
+            cellAttrs: AttrBuilderContext<HTMLTableCellElement>? = null,
             cell: ContentBuilder<HTMLTableCellElement>
         ) {
             val titledHeader = when {
@@ -88,7 +90,7 @@ public object Table {
                     scope = scope,
                     header = titledHeader,
                     footer = footer,
-                    cell = Cell(cellColor, scope, verticalAlignment, cell)
+                    cell = Cell(cellColor, scope, verticalAlignment, cellAttrs, cell)
                 )
             )
         }
@@ -401,6 +403,7 @@ public fun <T> Table(
                                 cell.color?.let { classes("table-$it") }
                                 cell.scope?.let { scope(it) }
                                 cell.verticalAlignment?.let { classes(it.toString()) }
+                                cell.cellAttrs?.invoke(this)
                             }) {
                                 cell.content(this)
                             }
